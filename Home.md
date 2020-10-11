@@ -1,3 +1,3 @@
 
 
-![From console](https://i.ibb.co/SJ0vMXb/cats.jpg)
+![From Console](https://i.ibb.co/BCb961y/Ekran-Al-nt-s.png)
